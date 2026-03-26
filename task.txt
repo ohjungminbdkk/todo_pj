@@ -1,0 +1,4 @@
+sudo apt update
+lpic study
+lpic study1
+list check
